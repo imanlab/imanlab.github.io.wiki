@@ -12,4 +12,5 @@
       - [Mini CV](Mini-CV)
       - [Table](Table)
       - [Publication list](Publication-list)
+      - [Carousel](Carousel)
 - [How to manage the domain](How-to-manage-the-domain)

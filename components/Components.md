@@ -13,3 +13,4 @@ Component list:
  - [Mini CV](Mini-CV)
  - [Table](Table)
  - [Publication list](Publication-list)
+ - [Carousel](Carousel)
